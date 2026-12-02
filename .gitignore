@@ -1,0 +1,18 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Base locale et exports générés
+*.db
+exports/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
